@@ -6,6 +6,7 @@ $yarn add react-router
 ```
 Sean's git instructions to create a branch to work on 
 ```
+$git pull
 $git checkout -b branch 
 $cd src
 $git init 
