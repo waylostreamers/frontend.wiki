@@ -13,3 +13,14 @@ $git init
 $git add .
 
 ```
+
+after you finish working 
+
+```
+$git status
+$git add .
+$git commit -m "commit message " 
+$git push --set-upstream origin router
+```
+
+
